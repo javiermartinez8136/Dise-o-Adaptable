@@ -1,0 +1,65 @@
+
+body{
+    background-color: rgb(195, 255, 255);
+    font-size: 20px;
+    text-align: center;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+.caja{
+    background-color: chocolate;
+    width: 1200px;
+    margin: auto;
+    padding: 20px;
+    margin-bottom: 30px;
+}
+
+.contenedor{
+    background-color: rgb(207, 79, 79);
+    width: 1200px;
+    height: 350px;
+    padding: 20px;
+    margin: auto;
+    
+}
+
+.card{
+    display: inline-block;
+    width: 300px;
+    background-color: powderblue;
+    padding: 10px;
+    margin: auto;
+    margin-top: 30px;
+}
+@media(max-width: 768px){
+    body {
+        background-color: antiquewhite;
+
+    }
+    .caja {
+        background-color: moccasin;
+        width: 90%;
+    }
+    .contenedor{
+        width: 100%;
+        height: 750px;
+        padding: 10px;
+        background-color: burlywood;
+    }
+    .card {
+        display: block;
+        width: 90%;
+        margin: auto;
+        margin-top: 20px;
+        
+    }
+    .card1{
+        background-color: rgb(248, 230, 178);
+    }
+    .card2{
+        background-color: rgb(255, 222, 150);
+    }
+    .card3{
+        background-color: rgb(243, 205, 148);
+    }
+}
